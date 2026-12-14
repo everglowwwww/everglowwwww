@@ -2,8 +2,6 @@
 
 **AI Product · Agent Evaluation · Interaction Design**
 
-I connect product questions, evaluation methods, and working prototypes.
-
 ## About
 
 I'm a master's student in Architecture at Tsinghua University, with a focus on human–computer interaction. My background brings together spatial design, AI product work, and hands-on prototyping.
