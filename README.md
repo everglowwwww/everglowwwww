@@ -10,6 +10,15 @@ I'm a master's student in Architecture at Tsinghua University, with a focus on h
 
 My product experience includes Shopee, Meituan, and Hikvision. I've worked on browser agents, AI chatbot strategies, AIGC workflows, and Agent/Skill evaluation. I care about understanding where a system fails, making its behavior measurable, and improving the experience around it.
 
+## Education
+
+| Period | Institution | Program | Academic Highlights |
+| --- | --- | --- | --- |
+| Sep 2025 - Jun 2028 (expected) | **Tsinghua University** | Master's in Architecture<br>Focus: Human–Computer Interaction | GPA: **3.94/4.00** · Top **5%** |
+| Sep 2020 - Jun 2025 | **Harbin Institute of Technology** | Bachelor's in Architecture | Ranked **1st** in the undergraduate program; recommended for postgraduate admission |
+
+**Selected honors:** National Scholarship (twice), Provincial Outstanding Graduate, and Provincial Merit Student.
+
 ## Focus Areas
 
 - **AI products and agents** — Browser agents, chatbot strategies, and workflows built around real user tasks.
@@ -50,9 +59,8 @@ A personal tool for monitoring A-share watchlists, detecting market changes, and
 
 `Python` `Data processing` `Automation`
 
-## Background & Toolkit
+## Toolkit
 
-- **Education** — Tsinghua University, master's in Architecture; Harbin Institute of Technology, bachelor's in Architecture.
 - **Product work** — AI product strategy, interaction flows, evaluation design, and data analysis.
 - **Tools** — Python, SQL, HTML/CSS/JavaScript, Codex, Claude, and Antigravity.
 
