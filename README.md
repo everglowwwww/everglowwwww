@@ -12,10 +12,27 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
 
 ## Education
 
-| Institution | Degree | Period |
-| --- | --- | --- |
-| **Tsinghua University** | Master's in Architecture | 2025.09–2028.06¹ |
-| **Harbin Institute of Technology** | Bachelor's in Architecture | 2020.09–2025.06 |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="480">Institution</th>
+      <th align="left" width="432">Degree</th>
+      <th align="left" width="288">Period</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Tsinghua University</strong></td>
+      <td>Master's in Architecture</td>
+      <td>2025.09–2028.06¹</td>
+    </tr>
+    <tr>
+      <td><strong>Harbin Institute of Technology</strong></td>
+      <td>Bachelor's in Architecture</td>
+      <td>2020.09–2025.06</td>
+    </tr>
+  </tbody>
+</table>
 
 ¹ Expected graduation. Master's focus: Human–Computer Interaction.
 
@@ -27,12 +44,42 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
 
 ## Internships
 
-| Company | Department | Role | Period |
-| :---: | --- | --- | --- |
-| <img src="shopee-logo.png" width="28" height="28" alt=""><br>**Shopee** | Migoo | AI Product<br>Manager Intern | 2026.10–<br>Present |
-| <img src="shopee-logo.png" width="28" height="28" alt=""><br>**Shopee** | AI Chatbot | AI Product<br>Manager Intern | 2026.08–<br>2026.10 |
-| <img src="meituan-logo.png" width="28" height="28" alt=""><br>**Meituan** | Core Local<br>Commerce (CLC) | AI Product<br>Manager Intern | 2026.03–<br>2026.08 |
-| <img src="hikvision-logo.png" width="78" alt=""><br>**Hikvision** | International<br>Business Center | AIoT Product<br>Manager Intern | 2026.01–<br>2026.03 |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" width="180">Company</th>
+      <th align="left" width="330">Department</th>
+      <th align="left" width="360">Role</th>
+      <th align="left" width="330">Period</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="shopee-logo.png" width="28" height="28" alt=""><br><strong>Shopee</strong></td>
+      <td>Migoo</td>
+      <td>AI Product Manager Intern</td>
+      <td>2026.10–Present</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="shopee-logo.png" width="28" height="28" alt=""><br><strong>Shopee</strong></td>
+      <td>AI Chatbot</td>
+      <td>AI Product Manager Intern</td>
+      <td>2026.08–2026.10</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="meituan-logo.png" width="28" height="28" alt=""><br><strong>Meituan</strong></td>
+      <td>Core Local Commerce (CLC)</td>
+      <td>AI Product Manager Intern</td>
+      <td>2026.03–2026.08</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="hikvision-logo.png" width="78" alt=""><br><strong>Hikvision</strong></td>
+      <td>International Business Center</td>
+      <td>AIoT Product Manager Intern</td>
+      <td>2026.01–2026.03</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Focus Areas
 
