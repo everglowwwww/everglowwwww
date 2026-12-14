@@ -22,7 +22,7 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
     <tr>
       <td><strong>Tsinghua University</strong></td>
       <td>Master's in Architecture</td>
-      <td>2025.09–2028.06¹</td>
+      <td>2025.09–2028.06</td>
     </tr>
     <tr>
       <td><strong>Harbin Institute of Technology</strong></td>
@@ -31,8 +31,6 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
     </tr>
   </tbody>
 </table>
-
-¹ Expected graduation. Master's focus: Human–Computer Interaction.
 
 **Academic highlights**
 
