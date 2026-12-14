@@ -12,12 +12,27 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
 
 ## Education
 
-| Period | Institution | Program | Academic Highlights |
-| --- | --- | --- | --- |
-| Sep 2025 - Jun 2028 (expected) | **Tsinghua University** | Master's in Architecture<br>Focus: Human–Computer Interaction | GPA: **3.94/4.00** · Top **5%** |
-| Sep 2020 - Jun 2025 | **Harbin Institute of Technology** | Bachelor's in Architecture | Ranked **1st** in the undergraduate program; recommended for postgraduate admission |
+| Institution | Degree | Period |
+| --- | --- | --- |
+| **Tsinghua University** | Master's in Architecture | 2025.09–2028.06¹ |
+| **Harbin Institute of Technology** | Bachelor's in Architecture | 2020.09–2025.06 |
 
-**Selected honors:** National Scholarship (twice), Provincial Outstanding Graduate, and Provincial Merit Student.
+¹ Expected graduation. Master's focus: Human–Computer Interaction.
+
+**Academic highlights**
+
+- **Tsinghua:** GPA **3.94/4.00** · Top **5%**.
+- **HIT:** Ranked **1st** in the undergraduate program · Recommended for postgraduate admission.
+- **Honors:** National Scholarship **×2** · Provincial Outstanding Graduate · Provincial Merit Student.
+
+## Internships
+
+| Company | Department | Role | Period |
+| :---: | --- | --- | --- |
+| <img src="shopee-logo.png" width="28" height="28" alt=""><br>**Shopee** | Migoo | AI Product<br>Manager Intern | 2026.10–<br>Present |
+| <img src="shopee-logo.png" width="28" height="28" alt=""><br>**Shopee** | AI Chatbot | AI Product<br>Manager Intern | 2026.08–<br>2026.10 |
+| <img src="meituan-logo.png" width="28" height="28" alt=""><br>**Meituan** | Core Local<br>Commerce (CLC) | AI Product<br>Manager Intern | 2026.03–<br>2026.08 |
+| <img src="hikvision-logo.png" width="78" alt=""><br>**Hikvision** | International<br>Business Center | AIoT Product<br>Manager Intern | 2026.01–<br>2026.03 |
 
 ## Focus Areas
 
