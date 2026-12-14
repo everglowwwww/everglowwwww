@@ -1,6 +1,7 @@
 # Leo Lee · 李沛霖
 
-**AI Product AI产品经理· Agent Evaluation Agent评测· Interaction Design 交互设计**
+**AI Product · Agent Evaluation · Interaction Design **
+**AI 产品经理 ｜ Agent评测 ｜ 交互设计**
 
 ## About
 
