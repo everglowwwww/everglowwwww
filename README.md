@@ -167,9 +167,5 @@ A personal tool for monitoring A-share watchlists, detecting market changes, and
 </p>
 
 <p align="center">
-  <a href="mailto:lipl25@mails.tsinghua.edu.cn">lipl25@mails.tsinghua.edu.cn</a>
-</p>
-
-<p align="center">
   <img src="profile-footer.svg" width="1200" alt="">
 </p>
