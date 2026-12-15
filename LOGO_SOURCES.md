@@ -14,3 +14,16 @@ Retrieved 2026-12-14.
 - **Harbin Institute of Technology:** [Wikipedia file page](https://en.wikipedia.org/wiki/File:HIT_logo.gif), [original GIF](https://upload.wikimedia.org/wikipedia/en/5/50/Harbin_Institute_of_Technology_%28crest%29.gif). Converted to PNG without changing the mark.
 
 University emblems retrieved 2026-12-15.
+
+## Toolkit marks and profile graphics
+
+- Figma, Adobe Photoshop, Python, HTML, CSS, JavaScript, and Git: [Skill Icons](https://github.com/tandpfun/skill-icons), obtained from https://skillicons.dev/icons?i=figma,ps,python,html,css,js,git,github,threejs,md&perline=10 .
+- Notion: [Skill Icons](https://skillicons.dev/icons?i=notion).
+- ChatGPT and Codex use the OpenAI mark from [Simple Icons v13](https://cdn.jsdelivr.net/npm/simple-icons@13/icons/openai.svg), with separate labels identifying the applications.
+- Claude: [Simple Icons v16](https://cdn.jsdelivr.net/npm/simple-icons@16/icons/claude.svg).
+- DeepSeek: [Lobe Icons](https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg).
+- Antigravity: [official website favicon](https://antigravity.google/favicon.svg).
+- SQL is a generic text tile, not a specific database product logo.
+- The introductory sentence animation and footer waves are authored SVG graphics for this profile.
+
+Toolkit sources retrieved 2026-12-15. Brand marks remain the property of their respective owners; layouts adapt their display size and add application labels.
