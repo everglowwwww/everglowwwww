@@ -109,8 +109,4 @@
   </picture>
 </p>
 
-- **设计与知识管理** — Figma、Photoshop、Notion。
-- **AI 工作流** — ChatGPT、Claude、DeepSeek、Codex、Antigravity。
-- **开发与数据分析** — Python、SQL、HTML、CSS、JavaScript、Git。
-
 <p align="center"><img src="profile-footer.svg" width="1200" alt=""></p>

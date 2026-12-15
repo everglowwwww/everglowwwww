@@ -109,8 +109,4 @@ An experimental music player inspired by Mineradio and MyChill, combining audio 
   </picture>
 </p>
 
-- **Design & knowledge** — Figma, Photoshop, Notion.
-- **AI workflows** — ChatGPT, Claude, DeepSeek, Codex, Antigravity.
-- **Development & data** — Python, SQL, HTML, CSS, JavaScript, Git.
-
 <p align="center"><img src="profile-footer.svg" width="1200" alt=""></p>
