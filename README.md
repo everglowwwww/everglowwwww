@@ -33,12 +33,12 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
   </thead>
   <tbody>
     <tr>
-      <td align="left" nowrap><img src="tsinghua-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Tsinghua University</strong></td>
+      <td align="left"><img src="tsinghua-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Tsinghua&nbsp;University</strong></td>
       <td>Master's in Architecture</td>
       <td>2025.09–2028.06</td>
     </tr>
     <tr>
-      <td align="left" nowrap><img src="hit-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Harbin Institute of Technology</strong></td>
+      <td align="left"><img src="hit-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Harbin&nbsp;Institute&nbsp;of&nbsp;Technology</strong></td>
       <td>Bachelor's in Architecture</td>
       <td>2020.09–2025.06</td>
     </tr>
