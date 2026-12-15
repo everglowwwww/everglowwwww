@@ -26,19 +26,22 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="480">Institution</th>
+      <th align="center" width="56" aria-label="University emblem">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="424">Institution</th>
       <th align="left" width="432">Degree</th>
       <th align="left" width="288">Period</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left"><img src="tsinghua-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Tsinghua&nbsp;University</strong></td>
+      <td align="center" width="56"><img src="tsinghua-logo.png" width="32" alt=""></td>
+      <td align="left"><strong>Tsinghua&nbsp;University</strong></td>
       <td>Master's in Architecture</td>
       <td>2025.09–2028.06</td>
     </tr>
     <tr>
-      <td align="left"><img src="hit-logo.png" width="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Harbin&nbsp;Institute&nbsp;of&nbsp;Technology</strong></td>
+      <td align="center" width="56"><img src="hit-logo.png" width="32" alt=""></td>
+      <td align="left"><strong>Harbin&nbsp;Institute&nbsp;of&nbsp;Technology</strong></td>
       <td>Bachelor's in Architecture</td>
       <td>2020.09–2025.06</td>
     </tr>
