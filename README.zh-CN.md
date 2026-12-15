@@ -22,9 +22,9 @@
   <thead>
     <tr>
       <th align="center" width="56" aria-label="校徽">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left" width="424">学校</th>
-      <th align="left" width="432">学位</th>
-      <th align="left" width="288">时间</th>
+      <th align="left" width="424">学校&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="432">学位&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="288">时间&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
     </tr>
   </thead>
   <tbody>
@@ -55,9 +55,9 @@
   <thead>
     <tr>
       <th align="center" width="180">公司</th>
-      <th align="left" width="330">部门</th>
-      <th align="left" width="360">岗位</th>
-      <th align="left" width="330">时间</th>
+      <th align="left" width="330">部门&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="360">岗位&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="330">时间&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
     </tr>
   </thead>
   <tbody>
