@@ -26,19 +26,19 @@ My product experience includes Shopee, Meituan, and Hikvision. I've worked on br
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="480">Institution</th>
+      <th align="center" width="480">Institution</th>
       <th align="left" width="432">Degree</th>
       <th align="left" width="288">Period</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Tsinghua University</strong></td>
+      <td align="center"><img src="tsinghua-logo.png" width="36" height="36" alt=""><br><strong>Tsinghua University</strong></td>
       <td>Master's in Architecture</td>
       <td>2025.09–2028.06</td>
     </tr>
     <tr>
-      <td><strong>Harbin Institute of Technology</strong></td>
+      <td align="center"><img src="hit-logo.png" width="41" height="36" alt=""><br><strong>Harbin Institute of Technology</strong></td>
       <td>Bachelor's in Architecture</td>
       <td>2020.09–2025.06</td>
     </tr>
