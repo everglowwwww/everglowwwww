@@ -1,6 +1,19 @@
-# Leo Lee · 李沛霖
+<h1 align="center">Leo Lee · 李沛霖</h1>
 
-**AI Product · Agent Evaluation · Interaction Design**
+<p align="center">
+  <picture>
+    <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1400&amp;color=79B8FF&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=46&amp;lines=AI+Product+%C2%B7+Agent+Evaluation%3BInteraction+Design+%C2%B7+HCI%3BTsinghua+University">
+    <source media="(max-width: 900px)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1400&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=46&amp;lines=AI+Product+%C2%B7+Agent+Evaluation%3BInteraction+Design+%C2%B7+HCI%3BTsinghua+University">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=2600&amp;pause=1400&amp;color=79B8FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=46&amp;lines=AI+Product+%C2%B7+Agent+Evaluation+%C2%B7+Interaction+Design%3BTsinghua+University+%C2%B7+Human-Computer+Interaction">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=2600&amp;pause=1400&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=46&amp;lines=AI+Product+%C2%B7+Agent+Evaluation+%C2%B7+Interaction+Design%3BTsinghua+University+%C2%B7+Human-Computer+Interaction" width="760" alt="AI Product · Agent Evaluation · Interaction Design — Tsinghua University · Human-Computer Interaction">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=everglowwwww&amp;label=Profile%20views&amp;color=0969da&amp;style=for-the-badge" alt="Profile views since this counter was added">
+  <a href="https://github.com/everglowwwww?tab=followers"><img src="https://img.shields.io/github/followers/everglowwwww?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=0969DA" alt="GitHub followers"></a>
+  <a href="https://github.com/everglowwwww?tab=repositories"><img src="https://img.shields.io/github/stars/everglowwwww?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Stars&amp;color=1A7F72" alt="Stars across GitHub repositories"></a>
+</p>
 
 ## About
 
@@ -119,7 +132,44 @@ A personal tool for monitoring A-share watchlists, detecting market changes, and
 
 ## Toolkit
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github&amp;perline=6" width="330" alt="Python, HTML, CSS, JavaScript, Git, and GitHub">
+</p>
+
 - **Product work** — AI product strategy, interaction flows, evaluation design, and data analysis.
 - **Tools** — Python, SQL, HTML/CSS/JavaScript, Codex, Claude, and Antigravity.
 
-[Explore my repositories](https://github.com/everglowwwww?tab=repositories)
+## GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/everglowwwww?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=everglowwwww&amp;theme=github-dark-blue&amp;hide_border=true&amp;border_radius=8&amp;date_format=Y.m.d&amp;card_width=495">
+      <img src="https://streak-stats.demolab.com?user=everglowwwww&amp;theme=default&amp;hide_border=true&amp;border_radius=8&amp;date_format=Y.m.d&amp;card_width=495" width="410" alt="GitHub contributions, current streak, and longest streak">
+    </picture>
+  </a>
+  <a href="https://github.com/everglowwwww?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=everglowwwww&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=6&amp;card_width=495&amp;custom_title=Repository+languages">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=everglowwwww&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;langs_count=6&amp;card_width=495&amp;custom_title=Repository+languages" width="410" alt="Language distribution across public repositories">
+    </picture>
+  </a>
+</p>
+
+<sub>Public GitHub activity. Language percentages describe repository code, not proficiency.</sub>
+
+## Connect with Me
+
+<p align="center">
+  <a href="https://github.com/everglowwwww"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit my GitHub profile"></a>
+  <a href="mailto:lipl25@mails.tsinghua.edu.cn"><img src="https://img.shields.io/badge/Email-0969DA?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Leo Lee"></a>
+  <img src="https://img.shields.io/badge/Xiaohongshu-321967167-FF2442?style=for-the-badge&amp;logo=xiaohongshu&amp;logoColor=white" alt="Xiaohongshu ID: 321967167">
+</p>
+
+<p align="center">
+  <a href="mailto:lipl25@mails.tsinghua.edu.cn">lipl25@mails.tsinghua.edu.cn</a>
+</p>
+
+<p align="center">
+  <img src="profile-footer.svg" width="1200" alt="">
+</p>
